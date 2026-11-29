@@ -289,6 +289,8 @@ Security measures were implemented to protect the backup environment:
 
     ![Screenshot 2026-11-11 133425](Pictures/Screenshot%202026-11-11%20133425.png)
 
+    ![Screenshot](Pictures/Screenshot.png)
+
     ![Screenshot 2026-11-11 133515](Pictures/Screenshot%202026-11-11%20133515.png)
 
 ## 9. Problems Encountered and Solutions
