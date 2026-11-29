@@ -19,22 +19,24 @@ other incidents.
 The backup solution uses Windows Server Backup on the Windows Server and
 an Ubuntu server with Samba as the remote backup storage location.
 
+
 ## 2. Server Environment
 
-  Component              Configuration
-  ---------------------- -------------------------------------------
-  Windows Server         DC01
-  Windows Server IP      `192.168.50.100`
-  Operating system       Windows Server 2025 Datacenter Evaluation
-  Ubuntu backup server   ubuntuserver1
-  Ubuntu IP              `192.168.50.50`
-  Operating system       Ubuntu 26.04.1 LTS
-  Backup software        Windows Server Backup
-  Backup protocol        SMB/Samba
-  Backup share           `\\192.168.50.50\Backups`
-  Samba account          `backupuser`
-  Backup source          `C:\CompanyData`
-  Ubuntu storage path    `/srv/samba/backups`
+| Component | Configuration |
+|---|---|
+| Windows Server | DC01 |
+| Windows Server IP | `192.168.50.100` |
+| Operating system | Windows Server 2025 Datacenter Evaluation |
+| Ubuntu backup server | ubuntuserver1 |
+| Ubuntu IP | `192.168.50.50` |
+| Operating system | Ubuntu 26.04.1 LTS |
+| Backup software | Windows Server Backup |
+| Backup protocol | SMB/Samba |
+| Backup share | `\\192.168.50.50\Backups` |
+| Samba account | `backupuser` |
+| Backup source | `C:\CompanyData` |
+| Ubuntu storage path | `/srv/samba/backups` |
+
 
 ## 3. Backup Storage and Samba Configuration
 
@@ -113,7 +115,7 @@ These checks were used to inspect the backup files stored on Ubuntu.
 
 ![Screenshot 2026-11-12 092142](Pictures/Screenshot%202026-11-12%20092142.png)
 
-![Screenshot 2026-11-16 121623](Pictures/Screenshot%202026-11-16%20121623.png)
+
 
 ## 4. Backup Policy and Schedule
 
@@ -187,14 +189,16 @@ The backup was verified using several checks:
 4.  The backup storage size increased to approximately 80 MB.
 5.  Windows Server could access the Samba share using authenticated
     credentials.
-6.  The backup directory contents were inspected using `ls -al` on
-    Ubuntu.
+6.  The backup directory contents were inspected using `ls -al /srv/samba/backups/` on Ubuntu.
+7. 'sudo du -sh /srv/samba/backups/*'is used to display the size of every file and folder inside /srv/samba/backups/ in a human-readable format.
 
 These checks confirm that the backup operation completed and that backup
 files were written to the remote storage server. They do not, by
 themselves, prove that a restore will succeed.
 
-![Screenshot 2026-11-16 200729](Pictures/Screenshot%202026-11-16%20200729.png)
+![Screenshot 2026-11-16 121623](Pictures/Screenshot%202026-11-16%20121623.png)
+
+![Screenshot 2026-11-29 171703](Pictures/Screenshot%202026-11-29%20171703.png)
 
 ## 7. Disaster Recovery Procedure
 
@@ -238,6 +242,8 @@ The following steps were performed:
 
 9.  Reviewed the recovery settings and started the recovery operation.
 
+![Screenshot 2026-11-26 135724](Pictures/Screenshot%202026-11-26%20135724.png)
+
 ### 7.3 Recovery result
 
 The Windows Server Backup console recorded the recovery operation as:
@@ -247,6 +253,9 @@ The Windows Server Backup console recorded the recovery operation as:
 The console screenshot shows the successful file recovery event at
 `2026-11-24 22:59`.
 
+![Screenshot 2026-11-26 140150](Pictures/Screenshot%202026-11-26%20140150.png)
+
+
 The recovery wizard was configured to restore the file to the alternate
 folder `C:\CompanyData\restore data`, preserving the original location
 and avoiding an unnecessary overwrite.
@@ -254,6 +263,8 @@ and avoiding an unnecessary overwrite.
 This test demonstrates that Windows Server Backup could locate the
 backup and complete a file recovery operation. The recovered file should
 also be opened and its contents checked as a final integrity check.
+
+![Screenshot 2026-11-26 140912](Pictures/Screenshot%202026-11-26%20140912.png)
 
 
 **Recovery test status:** A successful backup has been confirmed. A
