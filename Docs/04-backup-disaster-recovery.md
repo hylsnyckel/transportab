@@ -24,10 +24,10 @@ an Ubuntu server with Samba as the remote backup storage location.
   Component              Configuration
   ---------------------- -------------------------------------------
   Windows Server         DC01
-  Windows Server IP      192.168.50.100
+  Windows Server IP      `192.168.50.100`
   Operating system       Windows Server 2025 Datacenter Evaluation
   Ubuntu backup server   ubuntuserver1
-  Ubuntu IP              192.168.50.50
+  Ubuntu IP              `192.168.50.50`
   Operating system       Ubuntu 26.04.1 LTS
   Backup software        Windows Server Backup
   Backup protocol        SMB/Samba
