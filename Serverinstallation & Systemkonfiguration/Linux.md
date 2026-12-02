@@ -39,7 +39,7 @@ Denna dokumentation beskriver stegen för att installera Ubuntu Server och konfi
        enp0s3:
          dhcp4: no
          addresses:
-           - 192.168.50.10/24
+           - 192.168.50.50/24
          routes:
            - to: default
              via: 192.168.50.1

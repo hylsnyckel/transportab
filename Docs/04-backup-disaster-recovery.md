@@ -368,4 +368,4 @@ contents checked to complete the integrity verification.
 
 The current setup uses a separate backup server, but an additional
 offline or offsite copy is recommended to improve resilience and meet
-the 3-2-1 backup principle.
+the 3-2-1 backup principle. For ex. We need to have A copy at different physical site and then as an example, Bob boss can have a copy at home.
