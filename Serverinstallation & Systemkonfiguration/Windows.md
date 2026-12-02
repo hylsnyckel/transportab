@@ -22,11 +22,11 @@ För att en server ska vara pålitlig i nätverket bör den ha en statisk IP-adr
 3. Högerklicka på ditt nätverkskort och välj **Properties**.
 4. Markera **Internet Protocol Version 4 (TCP/IPv4)** och klicka på **Properties**.
 5. Välj **Use the following IP address** och fyll i:
-   * **IP address:** `192.168.1.50` *(exempel)*
+   * **IP address:** `192.168.50.100` *(exempel)*
    * **Subnet mask:** `255.255.255.0`
    * **Default gateway:** `192.168.1.1` *(routerns IP)*
 6. Välj **Use the following DNS server addresses** och fyll i:
-   * **Preferred DNS server:** `192.168.1.1`
+   * **Preferred DNS server:** `192.168.50.1`
    * **Alternate DNS server:** `8.8.8.8`
 7. Klicka på **OK** och stäng fönstren.
 
