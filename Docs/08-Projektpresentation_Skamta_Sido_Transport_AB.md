@@ -129,7 +129,7 @@ gäståtkomst.
 
 ## 7. Föreslagen nätverksarkitektur
 
-Projektet anger en Linux-serveradress i nätet 192.168.50.0/24 med
+Projektet anger en Linux-serveradress i nätet 192.168.50/24 med
 gateway 192.168.50.1. En lämplig framtida målbild är en centraliserad
 stjärntopologi där internetanslutningen går via en brandvägg/router till
 en hanterbar switch. Servrar, klienter och trådlösa accesspunkter
@@ -263,15 +263,4 @@ tydligare IT-miljö som kan växa med verksamheten.”
 - Routerval, VLAN och driftförslag i detta dokument är därför
   målbild/rekommendationer och behöver beslutas och testas.
 
-## Källunderlag
 
-Dokumentet har sammanställts utifrån följande filer i det uppladdade
-projektarkivet:
-
-- Docs/02.DC & ADDS Skämt & Sido Transport AB.md
-- Docs/01. share folder.md
-- Docs/07-Behörighetsmodell & Fildelning i Ubuntu Server (Samba).md
-- Docs/05-AI.md
-- Skärmbilder i Docs/Pictures/ Övriga projektfiler med rubrikerna
-  server-hardening, backup/disaster-recovery och troubleshooting saknade
-  innehåll i arkivet.
